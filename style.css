@@ -223,3 +223,5 @@ nav.tabs { top: 60px; }
   .topbar .brand-name { display: none; }
   .bar-nav a { padding: 6px 10px; }
 }
+
+.price-note { text-align: center; color: var(--muted); font-size: .9rem; margin: 10px 0 0; }
